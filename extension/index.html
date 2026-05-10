@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="">
+<head>
+    <meta charset="UTF-8"/>
+    <link rel="icon" href="/favicon.ico"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link
+            href="flowbite.min.css"
+            rel="stylesheet"
+    />
+    <link rel="stylesheet" href="index.css"/>
+    <script src="extension.js"></script>
+    <title>Vite App</title>
+</head>
+<body class="nunito text-gray-800 w-80">
+<div id="login" class="hidden bg-white px-4 py-4">
+    <form action="" id="form">
+        <div class="text-lg mb-4 quicksand">This a your Yowl Space</div>
+        <div class="mb-4 text-sm">
+            <span>You need to be connected to add a post</span>
+        </div>
+        <div class="mb-4">
+            <label for="email" class="mb-2">Email</label>
+            <span class="text-red-700 text-base">*</span>
+            <input
+                    id="email"
+                    name="email"
+                    type="text"
+                    class="border-2 border-gray-100 py-2 px-3 rounded-md w-full"
+            />
+        </div>
+        <div class="mb-4">
+            <label for="password" class="mb-2">Password</label>
+            <span class="text-red-700 text-base">*</span>
+            <input
+                    id="password"
+                    name="password"
+                    type="password"
+                    class="border-2 border-gray-100 py-2 px-3 rounded-md w-full"
+            />
+        </div>
+        <button
+                type="submit"
+                class="quicksand px-2 py-1 bg-colorviolet text-white mt-4 mb-4 rounded-md cursor-pointer"
+        >
+            Login
+        </button>
+    </form>
+</div>
+<div id="post" class="hidden bg-white px-4 py-4">
+    <div class="flex justify-end">
+        <form action="" id="formlogout">
+            <button
+                    type="submit"
+                    class="quicksand px-2 py-1 bg-red-400 text-white mt-4 mb-4 rounded-md cursor-pointer"
+            >
+                Logout
+            </button>
+        </form>
+    </div>
+    <form action="" id="formpost">
+        <div class="text-lg mb-4 quicksand">Create a post Yowl</div>
+        <button type="button" id="select-element" class="w-full text-sm text-purple-700 border border-purple-700 hover:bg-purple-100 rounded-md py-2 mb-4">
+            Select an element on the page
+        </button>
+        <div id="selected-element-display" class="text-xs text-gray-500 mb-2 hidden"></div>
+        <div id="content-selected-element-display" class="text-xs text-gray-500 mb-2 hidden"></div>
+
+        <div>
+            <label for="content" class="mb-2">Content</label>
+            <span class="text-red-700 text-base" id="content">*</span>
+            <textarea
+                    name="content"
+                    rows="4"
+                    class="border-2 border-gray-100 py-2 px-3 rounded-md w-full"
+            ></textarea>
+        </div>
+        <div>
+            <label for="categories" class="mb-2">Category </label>
+            <span class="text-red-700 text-base">*</span>
+            <div>
+                <select
+                        id="categories"
+                        class="border-2 border-gray-100 py-2 px-3 rounded-md w-full"
+                ></select>
+            </div>
+        </div>
+
+        <button
+                type="submit"
+                class="quicksand px-2 py-1 bg-colorviolet text-white mt-4 mb-4 rounded-md cursor-pointer"
+        >
+            Create
+        </button>
+    </form>
+</div>
+<script src="flowbite.min.js"></script>
+</body>
+</html>
+<style></style>
